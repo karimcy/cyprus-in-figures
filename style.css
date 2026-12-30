@@ -42,7 +42,7 @@ body[data-tint=sea] .glow.sea,body[data-tint=copper] .glow.copper,body[data-tint
 }
 
 /* ---- chapter bar ---- */
-.bar{position:fixed;z-index:40;top:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px;padding:7px 8px 7px 20px;border-radius:999px;max-width:calc(100vw - 32px)}
+.bar{position:fixed;z-index:40;top:16px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:18px;padding:7px 8px 7px 20px;border-radius:999px;max-width:calc(100vw - 32px);background:linear-gradient(150deg,rgba(255,255,255,.14),rgba(255,255,255,.06)),rgba(7,28,38,.8)}
 .brand{font-weight:650;font-variation-settings:"FLAR" 100;text-decoration:none;white-space:nowrap;font-size:16px}
 .links{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;border-radius:999px}
 .links::-webkit-scrollbar{display:none}
@@ -206,7 +206,7 @@ select option{background:#0d2b38;color:var(--ink)}
 .about ul{padding-left:1.1em}.about li+li{margin-top:7px}
 .fine{grid-column:1/-1;font-size:.86rem;color:var(--ink2);border-top:1px solid var(--line);padding-top:18px}
 
-.tip{position:fixed;z-index:50;left:0;top:0;pointer-events:none;padding:11px 15px;border-radius:15px;font-size:.9rem;line-height:1.45;max-width:290px;background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.08)),rgba(6,24,33,.8)}
+.tip{position:fixed;z-index:50;left:0;top:0;pointer-events:none;padding:11px 15px;border-radius:15px;font-size:.9rem;line-height:1.45;max-width:290px;background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.08)),rgba(6,24,33,.93)}
 .tip[hidden]{display:none}
 .tip .h{color:var(--ink2);font-size:.84rem}
 .tip .r{display:flex;align-items:baseline;gap:8px}
@@ -228,7 +228,7 @@ select option{background:#0d2b38;color:var(--ink)}
   section{scroll-margin-top:calc(28px - var(--pt))}
   main,.about{width:calc(100% - 28px)}
   .glass{-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%)}
-  .bar{top:auto;bottom:calc(12px + env(safe-area-inset-bottom));padding:6px;max-width:calc(100vw - 28px);background:linear-gradient(150deg,rgba(255,255,255,.18),rgba(255,255,255,.07)),rgba(7,28,38,.72)}
+  .bar{top:auto;bottom:calc(12px + env(safe-area-inset-bottom));padding:6px;max-width:calc(100vw - 28px);background:linear-gradient(150deg,rgba(255,255,255,.18),rgba(255,255,255,.07)),rgba(7,28,38,.9)}
   .links a{padding:10px 13px;font-size:15px}
   .hero{padding-top:44px;row-gap:22px}
   .lead{margin-top:18px}

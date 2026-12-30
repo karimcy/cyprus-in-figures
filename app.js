@@ -76,8 +76,9 @@ function timeFrame(el, years, height, { left = 6, right = 6, top = 26, bottom = 
 }
 function axis(f, years, y, x1 = 0) {
   f.svg.append(s("line", { x1, x2: f.W, y1: y, y2: y, stroke: "var(--axis)" }));
+  const tight = f.X(f.y0 + 1) - f.X(f.y0) < 37; // narrow phones: ’23 instead of 2023
   for (let k = f.y0; k < f.y0 + f.n; k++) {
-    if (years.includes(k)) f.svg.append(s("text", { x: f.X(k), y: f.height - 7, "text-anchor": "middle", cls: "num" }, String(k)));
+    if (years.includes(k)) f.svg.append(s("text", { x: f.X(k), y: f.height - 7, "text-anchor": "middle", cls: "num" }, tight ? "’" + String(k).slice(2) : String(k)));
     else f.svg.append(s("circle", { cx: f.X(k), cy: f.height - 11, r: 1.8, fill: "var(--mute)" }));
   }
 }
