@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cyprus in Figures 2026: how the island changed</title>
+<meta name="description" content="An interactive story of Cyprus from 2020 to 2025, built from the Statistical Service's Cyprus in Figures 2026.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#06161f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cyprus ended 2025 just 2,600 people short of a million">
+<meta property="og:description" content="Five years of change on the island, told with the official numbers.">
+<meta property="og:url" content="https://karimcy.github.io/cyprus-in-figures/">
+<meta property="og:image" content="https://karimcy.github.io/cyprus-in-figures/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/commissioner.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#people">Skip to the story</a>
+
+<div class="sky" aria-hidden="true">
+  <i class="glow sea"></i><i class="glow copper"></i><i class="glow lagoon"></i><i class="glow sand"></i>
+  <svg id="contours" viewBox="-560 -560 2120 1720" preserveAspectRatio="xMidYMid slice"></svg>
+</div>
+
+<nav class="bar glass" aria-label="Chapters">
+  <a class="brand" href="#top">Cyprus in Figures</a>
+  <div class="links">
+    <a href="#people">People</a><a href="#economy">Economy</a><a href="#debt">Debt</a><a href="#work">Work</a><a href="#prices">Prices</a><a href="#visitors">Visitors</a><a href="#trade">Trade</a><a href="#energy">Energy</a><a href="#life">Daily life</a><a href="#eu">EU</a><a href="#explore">All data</a>
+  </div>
+</nav>
+
+<main id="top">
+
+<header class="hero" data-tint="sea">
+  <div class="hero-copy">
+    <h1>Cyprus ended 2025 just 2,600&nbsp;people short of a&nbsp;million</h1>
+    <p class="lead">Five years earlier, in the first year of the pandemic, the island had 83,000 fewer residents, a shrinking economy and a public debt larger than its GDP. Here is what changed, told with the official numbers.</p>
+  </div>
+  <figure class="map" data-chart="map">
+    <div class="plot"></div>
+    <figcaption><span class="ctl"></span><span class="cap">Residents by district at the end of the year, in the area controlled by the Government of the Republic. 2025 is provisional.</span></figcaption>
+  </figure>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<section id="people" data-tint="sea">
+  <div class="head">
+    <h2>Five-sixths of the growth is people moving&nbsp;in</h2>
+    <p>The population grew by about 14,400 in 2025. Births outnumbered deaths by 2,429. The other 11,966 were net migration: people who came to live here, minus those who left.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w7" data-chart="growth"><figcaption><h3>Where new residents come from</h3><p>People added each year</p></figcaption><div class="plot"></div><footer data-p="7,8"></footer></figure>
+    <figure class="glass card w5" data-chart="births"><figcaption><h3>Births and deaths are drawing closer</h3><p>Number per year. Fertility was 1.3 children per woman in 2025</p></figcaption><div class="plot"></div><footer data-p="8"></footer></figure>
+    <figure class="glass card w6" data-chart="ages"><figcaption><h3>The gap between older people and children is widening</h3><p>Share of the population, %</p></figcaption><div class="plot"></div><footer data-p="6"></footer></figure>
+    <figure class="glass card w6" data-chart="lifeexp"><figcaption><h3>Lives are more than five years longer than in 2005</h3><p>Life expectancy at birth, years</p></figcaption><div class="plot"></div><footer data-p="8"></footer></figure>
+  </div>
+</section>
+
+<section id="economy" data-tint="copper">
+  <div class="head">
+    <h2>Information and communication went from sixth place to&nbsp;first</h2>
+    <p>More people, and a bigger economy: GDP reached €38.3 billion in 2025, 71% more than in 2020 before adjusting for inflation. The order of the industries behind it changed too. Press play to watch the climb.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w8" data-chart="race"><figcaption><h3>The ten largest industries</h3><p>Gross value added, € million at current prices</p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="16"></footer></figure>
+    <div class="stack w4">
+      <figure class="glass card" data-chart="realgdp"><figcaption><h3>Growth after inflation</h3><p>Annual change in real GDP, %</p></figcaption><div class="plot"></div><footer data-p="16"></footer></figure>
+      <figure class="glass card" data-chart="gni"><figcaption><h3>National income per person</h3><p>GNI per person at current prices, €</p></figcaption><div class="plot"></div><footer data-p="17"></footer></figure>
+    </div>
+    <figure class="glass card w12" data-chart="jobsoutput"><figcaption><h3>One job in twenty, but more than an eighth of the output</h3><p>Information and communication has 5.1% of employed people and 13.5% of value added. These are the industries where the two shares differ most, 2025</p></figcaption><div class="plot"></div><footer data-p="14,16" data-note="Shares of value added were calculated for this page"></footer></figure>
+  </div>
+</section>
+
+<section id="debt" data-tint="lagoon">
+  <div class="head">
+    <h2>Public debt more than halved as a share of&nbsp;GDP</h2>
+    <p>A growing economy makes old debt look smaller, but the debt itself fell as well, by €5.4 billion in five years. The government spent more than it earned in 2020 and has run a surplus in each year shown since.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w7" data-chart="debt"><figcaption><h3>What the government owes</h3><p>General government gross debt</p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="18"></footer></figure>
+    <figure class="glass card w5" data-chart="balance"><figcaption><h3>From deficit to surplus</h3><p>Revenue minus expenditure, % of GDP</p></figcaption><div class="plot"></div><footer data-p="18"></footer></figure>
+  </div>
+</section>
+
+<section id="work" data-tint="sea">
+  <div class="head">
+    <h2>75,000 more people are in&nbsp;work</h2>
+    <p>Employment passed half a million in 2025. Unemployment fell to 4.4%, and the share of people out of work for a long time more than halved.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w7" data-chart="unemp"><figcaption><h3>Unemployment is down, but still three times as high for the young</h3><p>Unemployment rate, %</p></figcaption><div class="plot"></div><footer data-p="15"></footer></figure>
+    <figure class="glass card w5" data-chart="nationality"><figcaption><h3>More of the workforce comes from abroad</h3><p>Employed people by nationality, %</p></figcaption><div class="plot"></div><footer data-p="14"></footer></figure>
+    <figure class="glass card w12" data-chart="pay"><figcaption><h3>In 2025 almost the whole pay rise was real</h3><p>Growth in earnings, %. The gap between the two columns is what inflation took or, in 2020, gave back</p></figcaption><div class="plot"></div><footer data-p="15"></footer></figure>
+  </div>
+</section>
+
+<section id="prices" data-tint="sand">
+  <div class="head">
+    <h2>Prices stopped climbing, but they did not come&nbsp;back down</h2>
+    <p>Inflation averaged 0.1% in 2025. The same basket of goods and services still cost 17% more than in 2020, and housing and energy rose most of all.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w7" data-chart="cpi"><figcaption><h3>What got more expensive</h3><p>Change in consumer prices to 2025, %</p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="20" data-note="Changes were calculated for this page from the published index"></footer></figure>
+    <div class="stack w5">
+      <figure class="glass card" data-chart="inflation"><figcaption><h3>Inflation</h3><p>Average annual change in consumer prices, %</p></figcaption><div class="plot"></div><footer data-p="20"></footer></figure>
+      <figure class="glass card" data-chart="hardship"><figcaption><h3>Fewer people are behind on bills, but incomes are less equal</h3><p>A higher Gini coefficient means more inequality</p></figcaption><div class="plot"></div><footer data-p="9"></footer></figure>
+    </div>
+  </div>
+</section>
+
+<section id="visitors" data-tint="copper">
+  <div class="head">
+    <h2>For every resident, 4.5&nbsp;tourists</h2>
+    <p>In 2020, with entry restricted for months, 632,000 tourists came. In 2025 there were 4.5 million, and tourism brought in €3.7 billion. Nearly a third came from the United Kingdom.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w5" data-chart="tourism"><figcaption><h3>The recovery</h3><p class="dyn"></p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="31"></footer></figure>
+    <figure class="glass card w7" data-chart="origins"><figcaption><h3>Where tourists come from</h3><p class="dyn"></p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="31"></footer></figure>
+  </div>
+</section>
+
+<section id="trade" data-tint="lagoon">
+  <div class="head">
+    <h2>Services earn more than goods cost, yet money still flows&nbsp;out</h2>
+    <p>Tourism is one of many services Cyprus sells to the world. Together they brought in €10 billion more than they cost in 2025, enough to cover the €7.3 billion gap in goods. But Cyprus also paid far more income abroad than it received, and that turned the total negative.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w5" data-chart="bop"><figcaption><h3>How the current account adds up</h3><p>Balances, € billion</p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="19"></footer></figure>
+    <figure class="glass card w7" data-chart="partners"><figcaption><h3>Who Cyprus trades goods with</h3><p class="dyn"></p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="22,23" data-note="Ranking covers the 26 partner countries listed"></footer></figure>
+  </div>
+</section>
+
+<section id="energy" data-tint="sand">
+  <div class="head">
+    <h2>Solar output is four and a half times what it was in&nbsp;2020</h2>
+    <p>Petroleum was a quarter of the import bill in 2025. At home the mix is shifting: renewables made 27% of the electricity produced, up from 12% in 2020. The average price of power has eased since 2023 but is still well above where it started.</p>
+  </div>
+  <div class="grid">
+    <figure class="glass card w7" data-chart="power"><figcaption><h3>How Cyprus makes its electricity</h3><p class="dyn"></p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="28"></footer></figure>
+    <figure class="glass card w5" data-chart="kwh"><figcaption><h3>A unit of electricity costs 72% more than in 2020</h3><p>Average price, € cents per kWh</p></figcaption><div class="plot"></div><footer data-p="28"></footer></figure>
+    <figure class="glass card w7" data-chart="temp"><figcaption><h3>Only February’s days were cooler than normal in 2025</h3><p class="dyn"></p></figcaption><div class="ctl"></div><div class="plot"></div><footer data-p="5"></footer></figure>
+    <figure class="glass card w5" data-chart="water"><figcaption><h3>Desalinated water overtook surface water in 2024</h3><p>Sources of water, million m³</p></figcaption><div class="plot"></div><footer data-p="29"></footer></figure>
+  </div>
+</section>
+
+<section id="life" data-tint="sea">
+  <div class="head">
+    <h2>Smaller numbers, everyday&nbsp;changes</h2>
+    <p>Not every shift shows up in GDP. These are the ones you might notice at home, on the road, in the classroom or at the doctor.</p>
+  </div>
+  <div class="bento" id="bento"></div>
+</section>
+
+<section id="eu" data-tint="copper">
+  <div class="head">
+    <h2>In the EU, only Malta’s population grew&nbsp;faster</h2>
+    <p>Set beside its neighbours, the island looks different depending on what you ask. Pick a measure to rank the member states, and choose a second country to compare with Cyprus.</p>
+  </div>
+  <div class="glass card eu" data-chart="eu"><div class="eu-side"></div><div class="eu-main"></div></div>
+</section>
+
+<section id="explore" data-tint="lagoon">
+  <div class="head">
+    <h2>Look up any of the 611&nbsp;indicators</h2>
+    <p>Everything above comes from these tables. Search them, browse by theme or take the whole set with you.</p>
+  </div>
+  <div class="glass card explorer">
+    <div class="tools">
+      <label class="search"><span>Search</span><input id="q" type="search" placeholder="Try sheep, divorces, solar or Libya" autocomplete="off"></label>
+      <label class="pick"><span>Theme</span><select id="theme"></select></label>
+      <button class="btn" id="csv" type="button">Download CSV</button>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div id="tables"></div>
+  </div>
+</section>
+
+</main>
+
+<footer class="about">
+  <div>
+    <h2>About these numbers</h2>
+    <p>The figures come from <a href="https://library.cystat.gov.cy/NEW/CYPRUS_IN_FIGURES-2026-EN-291226.pdf">Cyprus in Figures, 2026 edition</a>, <a href="https://www.cystat.gov.cy/en/PressRelease?id=75266">released on 29 December 2026</a>. The EU comparison on pages 38 to 41 is from Eurostat. © Republic of Cyprus, Statistical Service.</p>
+    <p>This is an unofficial, independent page. Labels were shortened, figures rearranged and some values calculated from the published ones. The Statistical Service is not responsible for this page or for any changes made here.</p>
+  </div>
+  <div>
+    <h2>Reading them well</h2>
+    <ul>
+      <li>Most tables print 2020, 2023, 2024 and 2025 only. Charts keep a gap where years are missing, and a dashed line across it.</li>
+      <li>2020 was a pandemic year, so rises measured from 2020 look larger than they would from a normal year, above all for tourism.</li>
+      <li>Many 2025 figures are provisional and may be revised.</li>
+      <li>The publication gives the 2025 population as 997,400 on page 6 and 996,600 on page 4. This page uses the detailed table on page 6.</li>
+      <li>Page 28 prints petroleum as 25.6% of imports in 2025. The publication's own totals give 25.3%.</li>
+    </ul>
+  </div>
+  <p class="fine">Island outline from Natural Earth. Typeface: Commissioner by Kostas Bartsokas. <a href="https://github.com/karimcy/cyprus-in-figures">Code and data on GitHub</a>.</p>
+</footer>
+
+<div class="tip glass" id="tip" role="status" hidden></div>
+<noscript><p style="position:relative;padding:2rem">The charts on this page need JavaScript. The full publication is on the Statistical Service's website.</p></noscript>
+<script src="geo.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
