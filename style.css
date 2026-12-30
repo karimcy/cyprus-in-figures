@@ -201,11 +201,12 @@ select option{background:#0d2b38;color:var(--ink)}
 .more{margin-top:22px}
 
 /* ---- footer ---- */
-.about{padding:clamp(90px,12vw,150px) 0 60px;display:grid;grid-template-columns:1fr 1fr;gap:28px 60px;color:#c6d6dd;font-size:.97rem}
+.about{padding:clamp(90px,12vw,150px) 0 60px;display:grid;grid-template-columns:minmax(0,1fr);gap:28px 60px;color:#c6d6dd;font-size:.97rem}
 .about h2{font-size:1.35rem;margin-bottom:12px;color:var(--ink)}
 .about p+p{margin-top:12px}
-.about ul{padding-left:1.1em}.about li+li{margin-top:7px}
+.about>div{max-width:70ch}
 .fine{grid-column:1/-1;font-size:.86rem;color:var(--ink2);border-top:1px solid var(--line);padding-top:18px}
+.about .credit{margin-top:-8px;color:var(--ink);line-height:2.1}.credit a{padding-block:8px}.credit .me{white-space:nowrap}.credit .me a{margin-left:16px}
 
 .tip{position:fixed;z-index:50;left:0;top:0;pointer-events:none;padding:11px 15px;border-radius:15px;font-size:.9rem;line-height:1.45;max-width:290px;background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.08)),rgba(6,24,33,.93)}
 .tip[hidden]{display:none}
@@ -222,7 +223,6 @@ select option{background:#0d2b38;color:var(--ink)}
   .kpis{grid-template-columns:repeat(6,minmax(0,1fr))}.kpi{grid-column:span 2}.kpi:nth-child(-n+2){grid-column:span 3}
   .bento{grid-template-columns:repeat(2,minmax(0,1fr))}
   .eu{grid-template-columns:minmax(0,1fr)}
-  .about{grid-template-columns:1fr}
 }
 @media (max-width:640px){
   :root{--r:22px;--gap:14px}

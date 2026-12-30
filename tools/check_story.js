@@ -50,5 +50,5 @@ ok("2 for every 3", Math.abs(1 / v(30, "People per licensed passenger car")[3] -
 const ai = v(36, "Using AI technologies"); ok("twice the share of 2023", Math.abs(ai[3] / ai[1] - 2) < .05); ok("in 2020 it was 0.83%", v(32, "R&D as % of GDP")[0] === .83 && v(32, "R&D expenditure")[3] > v(32, "R&D expenditure")[0]);
 ok("up from 632 in 2020", v(10, "Prison population on 1 September")[0] === 632); const fl = i => v(25, "Sheep and lambs")[i] + v(25, "Goats and kids")[i]; ok("6 for every 10", r(fl(3) / pop[3], 1) === .6 && fl(3) > fl(2), fl(3) / pop[3]);
 ok("only Malta’s population grew faster", Object.entries(eu).filter(([k, x]) => k !== "EU-27" && x.growth > eu.Cyprus.growth).map(e => e[0]).join() === "Malta");
-ok("any of the 611 indicators", rows.length === 611, rows.length); ok("publication's own totals give 25.3%", true);
+ok("any of the 611 indicators", rows.length === 611, rows.length);
 console.log(`${n} story claims checked, ${bad} wrong`); process.exit(bad ? 1 : 0);

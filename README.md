@@ -9,6 +9,7 @@ An interactive page about how Cyprus changed between 2020 and 2025, built from t
 | File | What it does |
 |---|---|
 | `index.html`, `style.css`, `app.js` | The page. Plain HTML, CSS and JavaScript, no libraries and no build step |
+| `visits.js` | Counts visits and clicks, without cookies or stored IP addresses |
 | `data.js` | 611 indicators, EU comparison, trade partners and temperatures, generated from the publication |
 | `geo.js` | Island outline and contour rings |
 | `tools/build_data.py` | Reads the PDF's text layer and writes `data.js` |
