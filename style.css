@@ -206,7 +206,7 @@ select option{background:#0d2b38;color:var(--ink)}
 .about p+p{margin-top:12px}
 .about>div{max-width:70ch}
 .fine{grid-column:1/-1;font-size:.86rem;color:var(--ink2);border-top:1px solid var(--line);padding-top:18px}
-.about .credit{margin-top:-8px;color:var(--ink);line-height:2.1}.credit a{padding-block:8px}.credit .me{white-space:nowrap}.credit .me a{margin-left:16px}
+.about .credit{margin-top:-8px;color:var(--ink);line-height:2.1}.credit a{padding-block:8px;white-space:nowrap}.credit .me{white-space:nowrap}.credit .me a{margin-left:16px}
 
 .tip{position:fixed;z-index:50;left:0;top:0;pointer-events:none;padding:11px 15px;border-radius:15px;font-size:.9rem;line-height:1.45;max-width:290px;background:linear-gradient(150deg,rgba(255,255,255,.2),rgba(255,255,255,.08)),rgba(6,24,33,.93)}
 .tip[hidden]{display:none}
